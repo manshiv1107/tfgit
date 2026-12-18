@@ -5,7 +5,7 @@ resource "azurerm_virtual_network" "vnet" {
   location = "centralindia"
   address_space = [ "10.14.0.0/16" ]
   tags = {
-    purpose = "demo"
+    purpose = "demo14"
     git = "true"
     env = "devenv"
   }
